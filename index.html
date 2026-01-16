@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Viator Navbar</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+        /* Navbar height */
+        nav.navbar {
+            height: 70px;
+        } 
+        /* Logo */
+        .navbar-brand img {
+            height: 32px;
+        }
+        /* Text under logo */
+        .navbar-brand small {
+            font-size: 12px;
+            color: #6c757d;
+            margin-top: -5px;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar bg-white border-bottom px-4 d-flex align-items-center">
+
+        <!-- Logo + small text under -->
+        <div class="logo d-flex flex-column align-items-start">
+            <img src="Viator_Logo.jpg" alt="Viator logo" style="height:32px; width:auto;" />
+            <small style="color:black; font-size:12px; margin-top:-5px;">a Tripadvisor company</small>
+        </div>
+
+        <!-- Discover button -->
+        <button class="btn btn-light rounded-pill ms-4 px-3">
+            Discover <i class="bi bi-chevron-down ms-1"></i>
+        </button>
+
+        <!-- Spacer pushes icons to the right -->
+        <div class="flex-grow-1"></div>
+
+        <!-- Right icons -->
+        <i class="bi bi-globe fs-5 ms-3" title="Worldwide"></i>
+        <i class="bi bi-gift fs-5 ms-3" title="Gifts"></i>
+
+        <!-- Profile button -->
+        <button class="btn btn-outline-secondary rounded-circle d-flex align-items-center justify-content-center ms-3"
+            style="width:40px; height:40px;" title="User Profile">
+            <i class="bi bi-person"></i>
+        </button>
+        <i class="bi bi-chevron-down ms-1"></i>
+
+    </nav>
+
+    <!-- Carousel / Hero Section -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="caption.jpg" class="d-block w-100" alt="..." style="height: 400px; object-fit:cover;">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                    <h2 style="font-size:3rem;">Do more with Viator</h2>
+                    <p>Plan better with 300,000+ travel experiences.</p>
+
+
+                    <!-- Search box -->
+                    <div class="d-flex gap-2 mt-3 bg-white p-2 rounded-pill align-items-center mx-auto" style="max-width:600px;">
+                        <input type="text" class="form-control border-0" placeholder="Where to?">
+                        <input type="date" class="form-control border-0">
+                        <button class="btn btn-success rounded-circle">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="caption2.webp" class="d-block w-100" alt="..." style="height: 400px; object-fit:cover;">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                    <h2 style="font-size:3rem;">Do more with Viator</h2>
+                    <p>Plan better with 300,000+ travel experiences.</p>
+
+                    <!-- Search box -->
+                    <div class="d-flex gap-2 mt-3 bg-white p-2 rounded-pill align-items-center mx-auto" style="max-width:600px;">
+                        <input type="text" class="form-control border-0" placeholder="Where to?">
+                        <input type="date" class="form-control border-0">
+                        <button class="btn btn-success rounded-circle">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="caption3.webp" class="d-block w-100" alt="..." style="height: 400px; object-fit:cover;">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+">
+                    <h2 style="font-size:3rem;">Do more with Viator</h2>
+                    <p>Plan better with 300,000+ travel experiences.</p>
+
+                    <!-- Search box -->
+                    <div class="d-flex gap-2 mt-3 bg-white p-2 rounded-pill align-items-center mx-auto" style="max-width:600px;">
+                        <input type="text" class="form-control border-0" placeholder="Where to?">
+                        <input type="date" class="form-control border-0">
+                        <button class="btn btn-success rounded-circle">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Carousel controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div> 
+
+   <!-- Why Book Section -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Why book with Viator?</h2>
+        <div class="row text-center mb-5">
+            <div class="col-md-3 mb-4">
+                <div class="p-3">
+                    <div class="mb-3 d-inline-block rounded-circle p-3" style="background:#f8d7da;">
+                        <i class="bi bi-telephone-fill fs-2 text-danger"></i>
+                    </div>
+                    <h3 class="fw-bold mt-2">24/7 customer support</h3>
+                    <p>No matter the time zone, we’re here to help.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="p-3">
+                    <div class="mb-3 d-inline-block rounded-circle p-3" style="background:#d1e7dd;">
+                        <i class="bi bi-balloon-fill fs-2 text-success"></i>
+                    </div>
+                    <h4 class="fw-bold mt-2">Earn rewards</h4>
+                    <p>Explore, earn, redeem, and repeat with our loyalty program.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="p-3">
+                    <div class="mb-3 d-inline-block rounded-circle p-3" style="background:#fff3cd;">
+                        <i class="bi bi-star-fill fs-2 text-warning"></i>
+                    </div>
+                    <h5 class="fw-bold mt-2">Millions of reviews</h5>
+                    <p>Plan and book with confidence using reviews from fellow travelers.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="p-3">
+                    <div class="mb-3 d-inline-block rounded-circle p-3" style="background:#d1e7dd;">
+                        <i class="bi bi-calendar3 fs-2 text-info"></i>
+                    </div>
+                    <h5 class="fw-bold mt-2">Plan your way</h5>
+                    <p>Stay flexible with free cancellation and the option to reserve now and pay later at no additional
+                        cost.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-light p-5 rounded-3 text-center" style="background-color:#f8f0ff !important;">
+            <h3 class="mb-3">Log in to manage bookings & Viator Rewards</h3>
+            <p>Don't have an account yet? <span  class="text-decoration-underline">Sign up</span></p>
+            <button class="btn btn-dark px-5">Log in</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
